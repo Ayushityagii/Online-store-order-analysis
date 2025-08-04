@@ -1,0 +1,31 @@
+Order ID,Order Date,Customer Name,Category,Product,Quantity,Unit Price,Total Sales,Region
+ORD001,2023-12-02,Ananya,Electronics,Tablet,1,954.15,954.15,South
+ORD002,2023-02-06,Aarav,Electronics,Headphones,5,946.21,4731.05,North
+ORD003,2023-05-28,Sai,Electronics,Laptop,4,372.13,1488.52,North
+ORD004,2023-10-22,Pari,Clothing,T-Shirt,5,864.1,4320.5,East
+ORD005,2023-02-23,Shaurya,Home Decor,Curtains,4,448.29,1793.16,West
+ORD006,2023-10-02,Prisha,Clothing,T-Shirt,4,479.13,1916.52,West
+ORD007,2023-12-07,Vivaan,Clothing,T-Shirt,3,284.11,852.33,North
+ORD008,2023-12-12,Aditya,Clothing,T-Shirt,2,345.54,691.08,East
+ORD009,2023-03-09,Ishaan,Electronics,Mobile,5,778.18,3890.9,East
+ORD010,2023-02-11,Ishaan,Electronics,Tablet,4,776.4,3105.6,South
+ORD011,2023-02-02,Diya,Clothing,T-Shirt,4,894.51,3578.04,North
+ORD012,2023-08-11,Saanvi,Home Decor,Cushion,4,535.53,2142.12,North
+ORD013,2023-12-05,Sai,Clothing,Shoes,3,203.65,610.95,East
+ORD014,2023-09-15,Vihaan,Clothing,T-Shirt,3,408.05,1224.15,South
+ORD015,2023-08-19,Reyansh,Home Decor,Curtains,3,875.06,2625.18,South
+ORD016,2023-07-09,Sara,Home Decor,Curtains,3,680.75,2042.25,West
+ORD017,2023-04-28,Sai,Home Decor,Cushion,4,958.58,3834.32,North
+ORD018,2023-08-22,Reyansh,Electronics,Tablet,5,980.67,4903.35,East
+ORD019,2023-07-01,Myra,Home Decor,Wall Art,3,782.61,2347.83,South
+ORD020,2023-05-31,Diya,Electronics,Laptop,4,432.82,1731.28,West
+ORD021,2023-03-22,Ira,Clothing,Jacket,5,263.95,1319.75,West
+ORD022,2023-02-24,Aditya,Clothing,T-Shirt,5,777.62,3888.1,West
+ORD023,2023-10-05,Ira,Home Decor,Lamp,1,729.35,729.35,South
+ORD024,2023-08-24,Shaurya,Home Decor,Curtains,3,85.67,257.01,South
+ORD025,2023-07-30,Navya,Electronics,Headphones,2,653.51,1307.02,West
+ORD026,2023-07-16,Diya,Clothing,Jacket,3,409.32,1227.96,South
+ORD027,2023-07-18,Ishaan,Home Decor,Lamp,5,869.99,4349.95,North
+ORD028,2023-12-13,Vivaan,Clothing,Jacket,1,445.92,445.92,West
+ORD029,2023-02-04,Ishaan,Home Decor,Wall Art,5,116.18,580.9,North
+ORD030,2023-06-09,Aarav,Home Decor,Cushion,4,721.29,2885.16,East
